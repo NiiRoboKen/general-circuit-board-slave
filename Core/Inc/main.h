@@ -59,44 +59,40 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define MCO_Pin GPIO_PIN_0
-#define MCO_GPIO_Port GPIOF
-#define T2C1_PWM1_Pin GPIO_PIN_0
-#define T2C1_PWM1_GPIO_Port GPIOA
-#define ls_1_1_Pin GPIO_PIN_3
-#define ls_1_1_GPIO_Port GPIOA
-#define ls_1_2_Pin GPIO_PIN_4
-#define ls_1_2_GPIO_Port GPIOA
-#define ls_2_1_Pin GPIO_PIN_5
-#define ls_2_1_GPIO_Port GPIOA
-#define ls_2_2_Pin GPIO_PIN_6
-#define ls_2_2_GPIO_Port GPIOA
-#define IDconfig1_Pin GPIO_PIN_7
-#define IDconfig1_GPIO_Port GPIOA
-#define IDconfig2_Pin GPIO_PIN_0
-#define IDconfig2_GPIO_Port GPIOB
-#define IDconfig3_Pin GPIO_PIN_1
-#define IDconfig3_GPIO_Port GPIOB
-#define T1C1_Enc2_2_Pin GPIO_PIN_8
-#define T1C1_Enc2_2_GPIO_Port GPIOA
-#define T1C2_Enc2_1_Pin GPIO_PIN_9
-#define T1C2_Enc2_1_GPIO_Port GPIOA
-#define IDconfig4_Pin GPIO_PIN_10
-#define IDconfig4_GPIO_Port GPIOA
+#define T2C1_Enc2_Pin GPIO_PIN_0
+#define T2C1_Enc2_GPIO_Port GPIOA
+#define T2C2_Enc2_Pin GPIO_PIN_1
+#define T2C2_Enc2_GPIO_Port GPIOA
+#define LS2_2_Pin GPIO_PIN_2
+#define LS2_2_GPIO_Port GPIOA
+#define LS2_1_Pin GPIO_PIN_3
+#define LS2_1_GPIO_Port GPIOA
+#define T3C2_PWM2_Pin GPIO_PIN_4
+#define T3C2_PWM2_GPIO_Port GPIOA
+#define DIR2_Pin GPIO_PIN_5
+#define DIR2_GPIO_Port GPIOA
+#define T3C1_PWM1_Pin GPIO_PIN_6
+#define T3C1_PWM1_GPIO_Port GPIOA
+#define DIR1_Pin GPIO_PIN_7
+#define DIR1_GPIO_Port GPIOA
+#define LS1_1_Pin GPIO_PIN_0
+#define LS1_1_GPIO_Port GPIOB
+#define LS1_2_Pin GPIO_PIN_1
+#define LS1_2_GPIO_Port GPIOB
+#define T1C1_Enc1_Pin GPIO_PIN_8
+#define T1C1_Enc1_GPIO_Port GPIOA
+#define T2C2_Enc1_Pin GPIO_PIN_9
+#define T2C2_Enc1_GPIO_Port GPIOA
+#define T1C3_Alart_Pin GPIO_PIN_10
+#define T1C3_Alart_GPIO_Port GPIOA
 #define SWDIO_Pin GPIO_PIN_13
 #define SWDIO_GPIO_Port GPIOA
 #define SWCLK_Pin GPIO_PIN_14
 #define SWCLK_GPIO_Port GPIOA
-#define T2C2_PWM2_Pin GPIO_PIN_3
-#define T2C2_PWM2_GPIO_Port GPIOB
-#define T3C1_Enc1_2_Pin GPIO_PIN_4
-#define T3C1_Enc1_2_GPIO_Port GPIOB
-#define T3C2_Enc1_1_Pin GPIO_PIN_5
-#define T3C2_Enc1_1_GPIO_Port GPIOB
-#define DIR2_Pin GPIO_PIN_6
-#define DIR2_GPIO_Port GPIOB
-#define DIR1_Pin GPIO_PIN_7
-#define DIR1_GPIO_Port GPIOB
+#define LED2_Pin GPIO_PIN_4
+#define LED2_GPIO_Port GPIOB
+#define LED1_Pin GPIO_PIN_5
+#define LED1_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
